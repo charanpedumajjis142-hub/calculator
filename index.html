@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Calc<span>.</span></h1>
+
+    <!-- History Panel -->
+    <div class="history-panel" id="historyPanel">
+      <div class="history-header">
+        <span>History</span>
+        <button id="clearHistory">Clear</button>
+      </div>
+      <ul id="historyList"></ul>
+    </div>
+
+    <!-- Calculator -->
+    <div class="calculator">
+      <!-- Display -->
+      <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <!-- Scientific Row -->
+      <div class="sci-row">
+        <button class="btn sci" data-action="sin">sin</button>
+        <button class="btn sci" data-action="cos">cos</button>
+        <button class="btn sci" data-action="tan">tan</button>
+        <button class="btn sci" data-action="log">log</button>
+        <button class="btn sci" data-action="ln">ln</button>
+        <button class="btn sci" data-action="sqrt">√</button>
+        <button class="btn sci" data-action="square">x²</button>
+        <button class="btn sci" data-action="pi">π</button>
+        <button class="btn sci" data-action="e">e</button>
+        <button class="btn sci" data-action="percent">%</button>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="grid">
+        <button class="btn utility" data-action="clear">AC</button>
+        <button class="btn utility" data-action="toggleSign">+/−</button>
+        <button class="btn utility" data-action="backspace">⌫</button>
+        <button class="btn operator" data-action="/">÷</button>
+
+        <button class="btn number" data-value="7">7</button>
+        <button class="btn number" data-value="8">8</button>
+        <button class="btn number" data-value="9">9</button>
+        <button class="btn operator" data-action="*">×</button>
+
+        <button class="btn number" data-value="4">4</button>
+        <button class="btn number" data-value="5">5</button>
+        <button class="btn number" data-value="6">6</button>
+        <button class="btn operator" data-action="-">−</button>
+
+        <button class="btn number" data-value="1">1</button>
+        <button class="btn number" data-value="2">2</button>
+        <button class="btn number" data-value="3">3</button>
+        <button class="btn operator" data-action="+">+</button>
+
+        <button class="btn number zero" data-value="0">0</button>
+        <button class="btn number" data-value=".">.</button>
+        <button class="btn equals" data-action="=">=</button>
+      </div>
+
+      <p class="hint">Keyboard supported · Type away</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
